@@ -826,14 +826,14 @@ urllib3 = ["packaging (>=20.0)", "urllib3 (>=1.26.15,<3.0.0)"]
 
 [[package]]
 name = "google-cloud-build"
-version = "3.43.0"
+version = "3.44.0"
 description = "Google Cloud Build API client library"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "google_cloud_build-3.43.0-py3-none-any.whl", hash = "sha256:a0f44bf7304041cedad6e4d3547de99279198584494e6690c1c5a81976ed926d"},
-    {file = "google_cloud_build-3.43.0.tar.gz", hash = "sha256:0336503e6f83587f7a315ec39a6e9ed3c3279e72b40a37f0ce3bf9eaf8e3ce00"},
+    {file = "google_cloud_build-3.44.0-py3-none-any.whl", hash = "sha256:c548c89fdf4ad6090b584d218e548ceb1a8ff4413d234d219a5275032c0e1e83"},
+    {file = "google_cloud_build-3.44.0.tar.gz", hash = "sha256:8c183105c9a14c6427a09b899ce02cfca4b097ef26e5053eb7af1c9bfa342a1e"},
 ]
 
 [package.dependencies]
